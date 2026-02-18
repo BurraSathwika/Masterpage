@@ -1,0 +1,28 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Masterpage.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <asp:Image ID="img1" runat="server" ImageUrl="https://www.paramountanz.com.au/wp-content/uploads/2023/12/Dora-The-Explorer-20th-Anniversary-2-SQ.jpg" Height="913px" Width="1053px" />
+        <br/>
+        <asp:LinkButton ID="Link1" runat="server" Text="Menu" Postbackurl="~/Menu.aspx"></asp:LinkButton> &nbsp;&nbsp;&nbsp;
+        <asp:LinkButton ID="Link2" runat="server" Text="Friends" PostBackUrl="~/Friends.aspx"></asp:LinkButton> &nbsp;&nbsp;&nbsp;
+        <asp:LinkButton ID="Link3" runat="server" Text="About" Postbackurl="~/About.aspx"></asp:LinkButton> &nbsp;&nbsp;&nbsp;
+        <asp:LinkButton ID="Link4" runat="server" Text="History" PostBackUrl="~/History.aspx"></asp:LinkButton>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <asp:LinkButton ID="Link5" runat="server" Text="contact us"></asp:LinkButton>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
